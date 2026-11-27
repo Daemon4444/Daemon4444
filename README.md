@@ -1,0 +1,41 @@
+# Hi, I'm Daemon 👋
+
+Building practical developer tools around **LLM Infrastructure**, **AI Agents**, **MCP**, and **Document / RAG Pipelines**.
+
+- Focus: Python, TypeScript, LLM Gateways, Agent Tooling, RAG & Document Parsing
+- Active open-source contributor to widely used AI engineering repositories
+- Building zero-bloat CLI utilities that solve everyday AI developer pain points
+
+---
+
+### Featured Project
+
+- [**mcp-token-doctor**](https://github.com/Daemon4444/mcp-token-doctor) — Zero-dependency CLI that audits your **Claude Code / Cursor / Windsurf / Claude Desktop / VS Code** MCP servers for context token bloat, schema nesting issues, startup latency, duplicate tool names, and hardcoded API keys.
+  ```bash
+  uvx --from git+https://github.com/Daemon4444/mcp-token-doctor mcp-token-doctor --demo
+  ```
+
+---
+
+### Open-Source Contributions
+
+Contributing bug fixes, security hardening, and database/runtime refactors to high-impact AI infrastructure projects:
+
+| Project | Focus Area | Highlights |
+| --- | --- | --- |
+| [**langgenius/dify**](https://github.com/langgenius/dify) | Backend / SQLAlchemy Lifecycle | Migrating tools and dataset retrievers to short-lived `session_factory` sessions ([#47375](https://github.com/langgenius/dify/pull/47375), [#47392](https://github.com/langgenius/dify/pull/47392)) |
+| [**docling-project/docling**](https://github.com/docling-project/docling) | Document Parsing / Backends | Fixing RFC 3986 case-insensitive URI scheme handling in shared declarative backend image loading ([#5637](https://github.com/docling-project/docling/pull/5637)) |
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | LLM Gateway / Security | Preventing Anthropic credential fallback leakage for MiniMax & Tencent provider routing ([#54824](https://github.com/BerriAI/litellm/pull/54824)) |
+
+---
+
+### Tech Stack
+
+`Python` · `TypeScript` · `FastAPI` · `SQLAlchemy` · `pytest` · `uv` · `MCP` · `LLM APIs` · `Docker`
+
+---
+
+### Connect
+
+- GitHub: [@Daemon4444](https://github.com/Daemon4444)
+- Open to collaborating on AI engineering tooling, MCP ecosystem tools, and open-source maintenance.
