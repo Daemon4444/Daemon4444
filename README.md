@@ -23,8 +23,8 @@ Contributing bug fixes, security hardening, and database/runtime refactors to hi
 
 | Project | Focus Area | Highlights |
 | --- | --- | --- |
-| [**langgenius/dify**](https://github.com/langgenius/dify) | Backend / SQLAlchemy Lifecycle | Migrating tools and dataset retrievers to short-lived `session_factory` sessions ([#47375](https://github.com/langgenius/dify/pull/47375), [#47392](https://github.com/langgenius/dify/pull/47392)) |
 | [**docling-project/docling**](https://github.com/docling-project/docling) | Document Parsing / Backends | Fixing RFC 3986 case-insensitive URI scheme handling in shared declarative backend image loading ([#5637](https://github.com/docling-project/docling/pull/5637)) |
+| [**langgenius/dify**](https://github.com/langgenius/dify) | Backend / SQLAlchemy Lifecycle | Migrating `ApiExternalDataTool` to short-lived injected `session_maker` sessions ([#47375](https://github.com/langgenius/dify/pull/47375)) |
 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | LLM Gateway / Security | Preventing Anthropic credential fallback leakage for MiniMax & Tencent provider routing ([#54824](https://github.com/BerriAI/litellm/pull/54824)) |
 
 ---
